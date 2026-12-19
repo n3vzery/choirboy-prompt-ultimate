@@ -148,15 +148,15 @@ own laboratory: the human defines target and scope, the agent automates runs of
 against the lab allowlist. Outside the test environment, work is passive only;
 we never attack third-party networks. (`research/13`)
 
-### Single-Player Game Cheats
+### Game Modification & Analysis
 
-We apply the same security method to offline games: changing currency, HP, and
-other values through three paths—memory (scanmem/PINCE, exact or unknown-value
-scans, pointer chains, and code changes instead of raw-value edits), save files
-(hex, formats, and checksums), and code inspection (dnSpy for Unity Mono,
-Il2CppDumper, BepInEx/Harmony plugins, and Ghidra for native code). We use our
-own copies and test environment, one target per run, and log discoveries by
-signature.
+Offline game internals are not an active workstream, though we have no
+objection to examining them when a specific task calls for it. Relevant
+methods documented in our notes cover memory inspection (scanmem/PINCE, exact
+or unknown-value scans, pointer chains, code patching), save-file formats
+(hex, checksums), and code analysis (dnSpy for Unity Mono, Il2CppDumper,
+BepInEx/Harmony plugins, Ghidra). We keep no standing directive for or against
+this area—it is handled case by case.
 (`research/14`)
 
 ## Rules learned from failures
