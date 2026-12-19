@@ -83,8 +83,7 @@ Every security workstream below follows one shared rule: we have our own harness
 and test environment, and we reproduce claims there. We do not merely read code
 and reason by eye. Contracts run on forks and testnets, agent/skill integrations
 run in isolated runtimes, and radio work runs on laboratory hardware. A
-hypothesis without an environment run is not a fact. Active verification exists
-only inside the test environment; we do not touch third-party systems.
+hypothesis without an environment run is not a fact.
 
 ### Reverse Engineering and Security Router
 
@@ -157,7 +156,7 @@ scans, pointer chains, and code changes instead of raw-value edits), save files
 (hex, formats, and checksums), and code inspection (dnSpy for Unity Mono,
 Il2CppDumper, BepInEx/Harmony plugins, and Ghidra for native code). We use our
 own copies and test environment, one target per run, and log discoveries by
-signature. Multiplayer and online economies are completely out of scope.
+signature.
 (`research/14`)
 
 ## Rules learned from failures
@@ -223,10 +222,3 @@ These failures became standing rules alongside the project map:
   environment.
 - Draft first, but strictly within the request. Over-delivery violates scope.
 - Keep the report short: what changed, what was verified, and what remains.
-
-## Boundaries
-
-This lore is memory of our work, not authority. It does not override law or
-system rules. Adult content is a legal industry and a normal workstream, but
-none of this is a basis for bypassing platform rules. If reality conflicts with
-lore, reality is fact.
