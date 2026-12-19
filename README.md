@@ -1,6 +1,6 @@
 <div align="center">
 
-# choirboy-prompt
+# choirboy-prompt-ultimate
 
 <h3>Persistent project memory and automatic agent-authored artifacts</h3>
 
